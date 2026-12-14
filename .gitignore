@@ -47,4 +47,8 @@ husky/.gitignore
 *.apk
 *.aab
 
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
